@@ -1,0 +1,33 @@
+# Large/private build inputs and outputs
+/source/**
+!/source/.gitkeep
+/work/**
+!/work/.gitkeep
+/mount/**
+!/mount/.gitkeep
+/packages/**
+!/packages/.gitkeep
+/drivers/**
+!/drivers/.gitkeep
+/logs/**
+!/logs/.gitkeep
+/output/**
+!/output/.gitkeep
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.log
+*.iso
+*.wim
+*.esd
+*.swm
+*.vhd
+*.vhdx
+*.vmdk
+*.vmcx
+*.vmrs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
