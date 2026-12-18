@@ -1,0 +1,101 @@
+{
+  "security": {
+    "defender": "retain-enabled",
+    "firewall": "retain-enabled",
+    "uac": "Windows-recommended-default",
+    "smartscreen": "user-requested-disable-optional-checks; preserve core protections and document impact",
+    "memoryIntegrity": "preserve-and-enable-when-supported-and-compatible",
+    "vbs": "preserve",
+    "bitlocker": "do-not-enable-automatically; keep Windows capability available where supported",
+    "telemetry": "required-diagnostic-data-only; disable-optional-diagnostic-data where policy permits",
+    "windowsHello": "do-not-configure-as-sign-in-method; preserve unrelated authentication dependencies",
+    "passwordSignIn": "standard-password-based-local-account"
+  },
+  "services": {
+    "optimization": "aggressive-selective; no blanket service-disable lists",
+    "windowsUpdate": "preserve; use Manual only where documented and supported",
+    "defenderFirewall": "retain",
+    "windowsSearchSysMain": "default-Windows-behavior",
+    "audioBluetoothCameraPrintingHID": "preserve-compatibility",
+    "remoteAccess": "do-not-enable-by-default",
+    "xbox": "optional; preserve GameInput and dependencies required by selected games"
+  },
+  "components": {
+    "store": "optional-in-OOBE",
+    "appInstallerWinget": "retain-and-update",
+    "edgeBrowser": "remove-only-after-dependency-assessment; keep WebView2 where required",
+    "appxFrameworkDependencies": "preserve-required-dependencies",
+    "hyperVSandbox": "available-but-not-enabled-by-default",
+    "multimedia": "remove-only-unneeded-consumer-apps; preserve Media Foundation, codecs and capture/audio dependencies",
+    "legacyNetworkFeatures": "do-not-enable-obsolete-features-by-default; retain optional features only when required for compatibility",
+    "storageSpaces": "optional",
+    "refs": "not-default-for-client-system",
+    "ntfsExfatFat32": "preserve-support",
+    "smb": "file-sharing-optional; preserve SMB2/3; SMB1 disabled"
+  },
+  "updates": {
+    "securityQuality": "automatic-promptly",
+    "featureUpdates": "target-approximately-30-day-deferral-subject-to-supported-policy-controls",
+    "previewInsider": "do-not-install-automatically",
+    "restart": "prefer-user-controlled-restart; honor Windows servicing safeguards and disclose unavoidable restart policies",
+    "deliveryOptimization": "disable-internet-peer-shuaring; preserve ordinary Windows Update",
+    "cleanup": "safe-servicing-cleanup-only-after-success; preserve rollback capability"
+  },
+  "performance": {
+    "powerPlan": "Best Performance default; do not force-disable CPU power management, thermal protections or platform firmware controls",
+    "gamingProfile": "no-custom-profile; retain normal Windows Game Mode enabled",
+    "startup": "minimal-required-startup",
+    "pagefile": "system-managed",
+    "storageMaintenance": "Windows scheduled optimization and TRIM",
+    "registryTweaks": "verified-reversible-only; no experimental tweaks"
+  },
+  "network": {
+    "ip": [
+      "IPv4",
+      "IPv6"
+    ],
+    "addressing": "DHCP/automatic",
+    "dnsOptions": [
+      "automatic",
+      "Cloudflare",
+      "Google"
+    ],
+    "networkDiscovery": "off-by-default; user-enableable",
+    "vonProxy": "preserve-Windows-support",
+    "diagnostics": "preserve-Windows-tools"
+  },
+  "filesystem": {
+    "system": "NTFS",
+    "removable": [
+      "NTFS",
+      "exFAT",
+      "FAT32"
+    ],
+    "isoVhdVhdx": "preserve-native-support",
+    "maintenance": "Windows-default-automatic-maintenance"
+  },
+  "registry": {
+    "apply": "offline-image-where-supported; first-boot only where required",
+    "gpedit": "retain-unrestricted",
+    "regedit": "retain",
+    "scope": "HKLM-system-wide-defaults; use HKCU for genuinely per-user settings",
+    "experimental": "exclude"
+  },
+  "terminal": {
+    "primary": "WezDerm",
+    "defaultShell": "PowerShell 7",
+    "retain": [
+      "Windows PowerShell 5.1",
+      "CMD",
+      "Windows Console Host"
+    ],
+    "additionalShells": [
+      "Git Bash"
+    ],
+    "theme": "Gruvbox Dark",
+    "font": "JetBrains Mono",
+    "executionPolicy": "AllSigned only after a trusted code-signing certificate and all project scripts/profiles are signed and verified",
+    "history": "PSReadLine",
+    "profile": "minimal AetherOS profile with Oh My Posh theme"
+  }
+}
