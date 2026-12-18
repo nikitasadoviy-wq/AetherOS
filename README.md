@@ -2,6 +2,10 @@
 
 AetherOS is a customized Windows 11 Pro installation image. It is **not** a new operating system. The project keeps Microsoft's Windows kernel, servicing stack, drivers, APIs, and system architecture.
 
+## License
+
+The original AetherOS project scripts, configuration, and documentation are licensed under **GNU GPL-3.0-only**; see [`LICENSE`](LICENSE). This license does not apply to Microsoft Windows, Microsoft components, OEM drivers, or separately distributed third-party software. Their original licenses remain in force. AetherOS is not affiliated with or endorsed by Microsoft.
+
 ## Project status
 
 - Requirements interview: complete (20/20 sections)
